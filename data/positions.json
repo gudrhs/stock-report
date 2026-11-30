@@ -5,7 +5,7 @@
 "entry": 52400,
 "entry_date": "2026-11-04",
 "peak": 58700,
-"days": 17,
+"days": 18,
 "score": 66.2,
 "grade": "",
 "signal_date": "2026-11-03"
@@ -15,8 +15,8 @@
 "market": "코스피200",
 "entry": 21850,
 "entry_date": "2026-11-26",
-"peak": 22450,
-"days": 2,
+"peak": 23100,
+"days": 3,
 "score": 70.3,
 "grade": "",
 "signal_date": "2026-11-25"
@@ -27,7 +27,7 @@
 "entry": 147600,
 "entry_date": "2026-11-26",
 "peak": 147600,
-"days": 2,
+"days": 3,
 "score": 68.9,
 "grade": "",
 "signal_date": "2026-11-25"

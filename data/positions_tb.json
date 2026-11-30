@@ -5,7 +5,7 @@
 "entry": 175900,
 "entry_date": "2026-11-05",
 "peak": 177300,
-"days": 16,
+"days": 17,
 "score": 49.7,
 "grade": "홈런",
 "signal_date": "2026-11-04"
@@ -16,21 +16,10 @@
 "entry": 58400,
 "entry_date": "2026-11-13",
 "peak": 58700,
-"days": 10,
+"days": 11,
 "score": 23.5,
 "grade": "홈런",
 "signal_date": "2026-11-12"
-},
-"180640": {
-"name": "한진칼",
-"market": "코스피200",
-"entry": 214500,
-"entry_date": "2026-11-24",
-"peak": 254000,
-"days": 4,
-"score": 85.8,
-"grade": "홈런",
-"signal_date": "2026-11-20"
 },
 "253450": {
 "name": "스튜디오드래곤",
@@ -38,7 +27,7 @@
 "entry": 32500,
 "entry_date": "2026-11-25",
 "peak": 34550,
-"days": 3,
+"days": 4,
 "score": 61.9,
 "grade": "홈런",
 "signal_date": "2026-11-24"
@@ -48,8 +37,8 @@
 "market": "코스피200",
 "entry": 54100,
 "entry_date": "2026-11-26",
-"peak": 57400,
-"days": 2,
+"peak": 60900,
+"days": 3,
 "score": 55.6,
 "grade": "홈런",
 "signal_date": "2026-11-25"
@@ -60,7 +49,7 @@
 "entry": 53200,
 "entry_date": "2026-11-26",
 "peak": 54300,
-"days": 2,
+"days": 3,
 "score": 46.1,
 "grade": "홈런",
 "signal_date": "2026-11-25"
@@ -70,8 +59,8 @@
 "market": "코스닥150",
 "entry": 13280,
 "entry_date": "2026-11-26",
-"peak": 13310,
-"days": 2,
+"peak": 13570,
+"days": 3,
 "score": 33.7,
 "grade": "홈런",
 "signal_date": "2026-11-25"
@@ -82,7 +71,7 @@
 "entry": 34450,
 "entry_date": "2026-11-27",
 "peak": 36900,
-"days": 1,
+"days": 2,
 "score": 54.9,
 "grade": "홈런",
 "signal_date": "2026-11-26"

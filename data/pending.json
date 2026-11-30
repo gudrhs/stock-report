@@ -1,4 +1,57 @@
 {
-"buy": [],
-"sell": []
+"buy": [
+{
+"code": "218410",
+"name": "RFHIC",
+"market": "코스닥150",
+"score": 85.2,
+"rank": 1,
+"grade": "",
+"signal_date": "2026-11-30"
+},
+{
+"code": "476830",
+"name": "알지노믹스",
+"market": "코스닥150",
+"score": 85.2,
+"rank": 2,
+"grade": "",
+"signal_date": "2026-11-30"
+},
+{
+"code": "099320",
+"name": "쎄트렉아이",
+"market": "코스닥150",
+"score": 76.4,
+"rank": 3,
+"grade": "",
+"signal_date": "2026-11-30"
+},
+{
+"code": "001040",
+"name": "CJ",
+"market": "코스피200",
+"score": 71.9,
+"rank": 4,
+"grade": "",
+"signal_date": "2026-11-30"
+},
+{
+"code": "000120",
+"name": "CJ대한통운",
+"market": "코스피200",
+"score": 61.3,
+"rank": 5,
+"grade": "",
+"signal_date": "2026-11-30"
+}
+],
+"sell": [
+{
+"code": "090430",
+"reason": "청선 6.5 — 5선 이탈",
+"severity": "청산",
+"signal_date": "2026-11-30"
+}
+]
 }

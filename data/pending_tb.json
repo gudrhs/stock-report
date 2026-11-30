@@ -1,4 +1,32 @@
 {
-"buy": [],
+"buy": [
+{
+"code": "180640",
+"name": "한진칼",
+"market": "코스피200",
+"score": 90.8,
+"rank": 1,
+"grade": "홈런",
+"signal_date": "2026-11-30"
+},
+{
+"code": "437730",
+"name": "삼현",
+"market": "코스닥150",
+"score": 73.2,
+"rank": 2,
+"grade": "홈런",
+"signal_date": "2026-11-30"
+},
+{
+"code": "053800",
+"name": "안랩",
+"market": "코스닥150",
+"score": 66.1,
+"rank": 4,
+"grade": "홈런",
+"signal_date": "2026-11-30"
+}
+],
 "sell": []
 }
