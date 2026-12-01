@@ -5,7 +5,7 @@
 "entry": 52400,
 "entry_date": "2026-11-04",
 "peak": 58700,
-"days": 18,
+"days": 19,
 "score": 66.2,
 "grade": "",
 "signal_date": "2026-11-03"
@@ -15,21 +15,65 @@
 "market": "코스피200",
 "entry": 21850,
 "entry_date": "2026-11-26",
-"peak": 23100,
-"days": 3,
+"peak": 23200,
+"days": 4,
 "score": 70.3,
 "grade": "",
 "signal_date": "2026-11-25"
 },
-"090430": {
-"name": "아모레퍼시픽",
-"market": "코스피200",
-"entry": 147600,
-"entry_date": "2026-11-26",
-"peak": 147600,
-"days": 3,
-"score": 68.9,
+"218410": {
+"name": "RFHIC",
+"market": "코스닥150",
+"entry": 71700,
+"entry_date": "2026-12-01",
+"peak": 71700,
+"days": 1,
+"score": 85.2,
 "grade": "",
-"signal_date": "2026-11-25"
+"signal_date": "2026-11-30"
+},
+"476830": {
+"name": "알지노믹스",
+"market": "코스닥150",
+"entry": 28900,
+"entry_date": "2026-12-01",
+"peak": 29900,
+"days": 1,
+"score": 85.2,
+"grade": "",
+"signal_date": "2026-11-30"
+},
+"099320": {
+"name": "쎄트렉아이",
+"market": "코스닥150",
+"entry": 85000,
+"entry_date": "2026-12-01",
+"peak": 85000,
+"days": 1,
+"score": 76.4,
+"grade": "",
+"signal_date": "2026-11-30"
+},
+"001040": {
+"name": "CJ",
+"market": "코스피200",
+"entry": 132300,
+"entry_date": "2026-12-01",
+"peak": 132500,
+"days": 1,
+"score": 71.9,
+"grade": "",
+"signal_date": "2026-11-30"
+},
+"000120": {
+"name": "CJ대한통운",
+"market": "코스피200",
+"entry": 70700,
+"entry_date": "2026-12-01",
+"peak": 70700,
+"days": 1,
+"score": 61.3,
+"grade": "",
+"signal_date": "2026-11-30"
 }
 }
