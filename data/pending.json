@@ -1,14 +1,11 @@
 {
-"buy": [
+"buy": [],
+"sell": [
 {
-"code": "161890",
-"name": "한국콜마",
-"market": "코스피200",
-"score": 77.4,
-"rank": 1,
-"grade": "",
-"signal_date": "2026-12-01"
+"code": "218410",
+"reason": "장대음봉 -5.4%",
+"severity": "청산",
+"signal_date": "2026-12-02"
 }
-],
-"sell": []
+]
 }
