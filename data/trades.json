@@ -6462,5 +6462,21 @@
 "reason": "장중 손절 (기준 -10.0%) -10.0%",
 "severity": "손절",
 "cum": 0.01
+},
+{
+"strategy": "기존",
+"grade": "",
+"code": "218410",
+"name": "RFHIC",
+"market": "코스닥150",
+"entry_date": "2026-12-01",
+"exit_date": "2026-12-03",
+"entry": 71700,
+"exit": 70900,
+"pnl": -1.12,
+"days": 2,
+"reason": "장대음봉 -5.4%",
+"severity": "청산",
+"cum": -3.18
 }
 ]

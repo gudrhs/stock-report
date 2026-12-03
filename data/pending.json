@@ -1,11 +1,23 @@
 {
-"buy": [],
-"sell": [
+"buy": [
 {
-"code": "218410",
-"reason": "장대음봉 -5.4%",
-"severity": "청산",
-"signal_date": "2026-12-02"
+"code": "071050",
+"name": "한국금융지주",
+"market": "코스피200",
+"score": 75.8,
+"rank": 1,
+"grade": "",
+"signal_date": "2026-12-03"
+},
+{
+"code": "022100",
+"name": "포스코DX",
+"market": "코스피200",
+"score": 71.3,
+"rank": 3,
+"grade": "",
+"signal_date": "2026-12-03"
 }
-]
+],
+"sell": []
 }

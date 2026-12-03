@@ -5,7 +5,7 @@
 "entry": 52400,
 "entry_date": "2026-11-04",
 "peak": 58700,
-"days": 20,
+"days": 21,
 "score": 66.2,
 "grade": "",
 "signal_date": "2026-11-03"
@@ -16,29 +16,18 @@
 "entry": 21850,
 "entry_date": "2026-11-26",
 "peak": 23200,
-"days": 5,
+"days": 6,
 "score": 70.3,
 "grade": "",
 "signal_date": "2026-11-25"
-},
-"218410": {
-"name": "RFHIC",
-"market": "코스닥150",
-"entry": 71700,
-"entry_date": "2026-12-01",
-"peak": 71700,
-"days": 2,
-"score": 85.2,
-"grade": "",
-"signal_date": "2026-11-30"
 },
 "476830": {
 "name": "알지노믹스",
 "market": "코스닥150",
 "entry": 28900,
 "entry_date": "2026-12-01",
-"peak": 30150,
-"days": 2,
+"peak": 31550,
+"days": 3,
 "score": 85.2,
 "grade": "",
 "signal_date": "2026-11-30"
@@ -48,8 +37,8 @@
 "market": "코스닥150",
 "entry": 85000,
 "entry_date": "2026-12-01",
-"peak": 85000,
-"days": 2,
+"peak": 90100,
+"days": 3,
 "score": 76.4,
 "grade": "",
 "signal_date": "2026-11-30"
@@ -60,7 +49,7 @@
 "entry": 132300,
 "entry_date": "2026-12-01",
 "peak": 132500,
-"days": 2,
+"days": 3,
 "score": 71.9,
 "grade": "",
 "signal_date": "2026-11-30"
@@ -70,8 +59,8 @@
 "market": "코스피200",
 "entry": 70700,
 "entry_date": "2026-12-01",
-"peak": 70700,
-"days": 2,
+"peak": 71700,
+"days": 3,
 "score": 61.3,
 "grade": "",
 "signal_date": "2026-11-30"
@@ -82,7 +71,7 @@
 "entry": 138000,
 "entry_date": "2026-12-02",
 "peak": 142500,
-"days": 1,
+"days": 2,
 "score": 77.4,
 "grade": "",
 "signal_date": "2026-12-01"

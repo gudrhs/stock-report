@@ -5,7 +5,7 @@
 "entry": 175900,
 "entry_date": "2026-11-05",
 "peak": 177300,
-"days": 19,
+"days": 20,
 "score": 49.7,
 "grade": "홈런",
 "signal_date": "2026-11-04"
@@ -16,7 +16,7 @@
 "entry": 58400,
 "entry_date": "2026-11-13",
 "peak": 58700,
-"days": 13,
+"days": 14,
 "score": 23.5,
 "grade": "홈런",
 "signal_date": "2026-11-12"
@@ -27,7 +27,7 @@
 "entry": 32500,
 "entry_date": "2026-11-25",
 "peak": 34550,
-"days": 6,
+"days": 7,
 "score": 61.9,
 "grade": "홈런",
 "signal_date": "2026-11-24"
@@ -37,8 +37,8 @@
 "market": "코스피200",
 "entry": 54100,
 "entry_date": "2026-11-26",
-"peak": 60900,
-"days": 5,
+"peak": 63500,
+"days": 6,
 "score": 55.6,
 "grade": "홈런",
 "signal_date": "2026-11-25"
@@ -49,7 +49,7 @@
 "entry": 34450,
 "entry_date": "2026-11-27",
 "peak": 36900,
-"days": 4,
+"days": 5,
 "score": 54.9,
 "grade": "홈런",
 "signal_date": "2026-11-26"
@@ -60,7 +60,7 @@
 "entry": 275500,
 "entry_date": "2026-12-01",
 "peak": 275500,
-"days": 2,
+"days": 3,
 "score": 90.8,
 "grade": "홈런",
 "signal_date": "2026-11-30"
@@ -70,8 +70,8 @@
 "market": "코스닥150",
 "entry": 68100,
 "entry_date": "2026-12-01",
-"peak": 68400,
-"days": 2,
+"peak": 69000,
+"days": 3,
 "score": 73.2,
 "grade": "홈런",
 "signal_date": "2026-11-30"
@@ -82,9 +82,31 @@
 "entry": 23150,
 "entry_date": "2026-12-02",
 "peak": 23150,
-"days": 1,
+"days": 2,
 "score": 25.3,
 "grade": "홈런",
 "signal_date": "2026-12-01"
+},
+"002790": {
+"name": "아모레퍼시픽홀딩스",
+"market": "코스피200",
+"entry": 29150,
+"entry_date": "2026-12-03",
+"peak": 29350,
+"days": 1,
+"score": 24.5,
+"grade": "홈런",
+"signal_date": "2026-12-02"
+},
+"068270": {
+"name": "셀트리온",
+"market": "코스피200",
+"entry": 226500,
+"entry_date": "2026-12-03",
+"peak": 226500,
+"days": 1,
+"score": 18.5,
+"grade": "홈런",
+"signal_date": "2026-12-02"
 }
 }
