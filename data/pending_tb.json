@@ -1,21 +1,11 @@
 {
-"buy": [
-{
-"code": "277810",
-"name": "레인보우로보틱스",
-"market": "코스닥150",
-"score": 77.5,
-"rank": 2,
-"grade": "홈런",
-"signal_date": "2026-12-03"
-}
-],
+"buy": [],
 "sell": [
 {
-"code": "068270",
-"reason": "B 59.9 < 60 이탈",
+"code": "253450",
+"reason": "B 57.9 < 60 이탈",
 "severity": "이탈",
-"signal_date": "2026-12-03"
+"signal_date": "2026-12-04"
 }
 ]
 }
