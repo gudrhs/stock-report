@@ -6558,5 +6558,53 @@
 "reason": "장중 손절 (기준 -10.0%) -10.0%",
 "severity": "손절",
 "cum": -4.33
+},
+{
+"strategy": "기존",
+"grade": "",
+"code": "099320",
+"name": "쎄트렉아이",
+"market": "코스닥150",
+"entry_date": "2026-12-01",
+"exit_date": "2026-12-07",
+"entry": 85000,
+"exit": 78800,
+"pnl": -7.29,
+"days": 4,
+"reason": "청선 12.3 — 8.0선 초과 급이탈",
+"severity": "청산",
+"cum": -3.88
+},
+{
+"strategy": "TB",
+"grade": "홈런",
+"code": "253450",
+"name": "스튜디오드래곤",
+"market": "코스닥150",
+"entry_date": "2026-11-25",
+"exit_date": "2026-12-07",
+"entry": 32500,
+"exit": 30450,
+"pnl": -6.31,
+"days": 8,
+"reason": "B 57.9 < 60 이탈",
+"severity": "이탈",
+"cum": -4.94
+},
+{
+"strategy": "기존",
+"grade": "",
+"code": "476830",
+"name": "알지노믹스",
+"market": "코스닥150",
+"entry_date": "2026-12-01",
+"exit_date": "2026-12-07",
+"entry": 28900,
+"exit": 29500,
+"pnl": 2.08,
+"days": 4,
+"reason": "장대음봉 -7.0%",
+"severity": "청산",
+"cum": -3.68
 }
 ]

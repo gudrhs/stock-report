@@ -1,11 +1,14 @@
 {
-"buy": [],
-"sell": [
+"buy": [
 {
-"code": "253450",
-"reason": "B 57.9 < 60 이탈",
-"severity": "이탈",
-"signal_date": "2026-12-04"
+"code": "456160",
+"name": "지투지바이오",
+"market": "코스닥150",
+"score": 74.4,
+"rank": 2,
+"grade": "홈런",
+"signal_date": "2026-12-07"
 }
-]
+],
+"sell": []
 }
