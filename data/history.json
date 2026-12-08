@@ -123617,5 +123617,676 @@
 "last": "2026-12-07"
 }
 }
+},
+"2026-12-08": {
+"date": "2026-12-08",
+"generated": "2026-12-08T06:54:22",
+"universe": {
+"kospi200": 200,
+"kosdaq150": 150,
+"scanned": 348
+},
+"buy": [
+{
+"code": "004990",
+"name": "롯데지주",
+"market": "코스피200",
+"score": 86.1,
+"hold": 7,
+"gs_mean": 0.96,
+"gs_std": 1.01,
+"gbuy": 28.8,
+"gsell": 0.0,
+"slope5": 23.1,
+"t": 22.9,
+"b": 73.9,
+"u": 71.3,
+"red": true,
+"ma30": 22466,
+"spike": false,
+"wick": false,
+"big_down": false,
+"r20": 22.4,
+"close": 27300,
+"chg1": 5.41,
+"chg5": 21.88,
+"chg20": 22.42,
+"amount": 35515088700,
+"vol": 1300919,
+"rank": 1
+},
+{
+"code": "022100",
+"name": "포스코DX",
+"market": "코스피200",
+"score": 82.0,
+"hold": 8,
+"gs_mean": 0.85,
+"gs_std": 1.21,
+"gbuy": 39.6,
+"gsell": 0.0,
+"slope5": 17.8,
+"t": 21.8,
+"b": 67.8,
+"u": 59.1,
+"red": true,
+"ma30": 21228,
+"spike": true,
+"wick": false,
+"big_down": false,
+"r20": 22.2,
+"close": 25900,
+"chg1": 5.5,
+"chg5": 14.6,
+"chg20": 22.17,
+"amount": 20764444400,
+"vol": 801716,
+"rank": 2
+},
+{
+"code": "086280",
+"name": "현대글로비스",
+"market": "코스피200",
+"score": 64.1,
+"hold": 11,
+"gs_mean": 1.76,
+"gs_std": 1.19,
+"gbuy": 21.5,
+"gsell": 0.0,
+"slope5": 4.0,
+"t": 11.5,
+"b": 58.9,
+"u": 48.3,
+"red": true,
+"ma30": 200323,
+"spike": false,
+"wick": false,
+"big_down": false,
+"r20": 8.7,
+"close": 214000,
+"chg1": 3.88,
+"chg5": 4.65,
+"chg20": 8.68,
+"amount": 21989784000,
+"vol": 102756,
+"rank": 3
+}
+],
+"buy_total": 3,
+"sell": [
+{
+"code": "323410",
+"name": "카카오뱅크",
+"market": "코스피200",
+"entry": 21850,
+"entry_date": "2026-11-26",
+"days": 9,
+"price": 22600,
+"pnl": 3.43,
+"reason": "적선 5일 기울기 -3.6 — 상승탄력 꺾임",
+"severity": "청산",
+"grade": "",
+"gsell": 3.1,
+"gbuy": 17.2,
+"gb_slope5": -3.6,
+"t": 30.8,
+"b": 61.1,
+"above_ma30": true,
+"red": true
+}
+],
+"hold": [
+{
+"code": "089860",
+"name": "롯데렌탈",
+"market": "코스피200",
+"entry": 52400,
+"entry_date": "2026-11-04",
+"days": 24,
+"price": 58200,
+"pnl": 11.07,
+"reason": "위꼬리 2.0",
+"severity": "주의",
+"grade": "",
+"gsell": 1.0,
+"gbuy": 17.8,
+"gb_slope5": -1.0,
+"t": 36.3,
+"b": 66.1,
+"above_ma30": true,
+"red": true
+},
+{
+"code": "001040",
+"name": "CJ",
+"market": "코스피200",
+"entry": 132300,
+"entry_date": "2026-12-01",
+"days": 6,
+"price": 144400,
+"pnl": 9.15,
+"reason": "위꼬리 0.66",
+"severity": "주의",
+"grade": "",
+"gsell": 0.0,
+"gbuy": 33.3,
+"gb_slope5": 11.4,
+"t": 27.9,
+"b": 69.9,
+"above_ma30": true,
+"red": true
+},
+{
+"code": "000120",
+"name": "CJ대한통운",
+"market": "코스피200",
+"entry": 70700,
+"entry_date": "2026-12-01",
+"days": 6,
+"price": 74100,
+"pnl": 4.81,
+"reason": "위꼬리 4.0",
+"severity": "주의",
+"grade": "",
+"gsell": 0.1,
+"gbuy": 16.5,
+"gb_slope5": 8.2,
+"t": 16.3,
+"b": 62.7,
+"above_ma30": true,
+"red": true
+},
+{
+"code": "022100",
+"name": "포스코DX",
+"market": "코스피200",
+"entry": 24200,
+"entry_date": "2026-12-04",
+"days": 3,
+"price": 25900,
+"pnl": 7.02,
+"reason": "조건 유지",
+"severity": "정상",
+"grade": "",
+"gsell": 0.0,
+"gbuy": 39.6,
+"gb_slope5": 17.8,
+"t": 21.8,
+"b": 67.8,
+"above_ma30": true,
+"red": true
+},
+{
+"code": "004990",
+"name": "롯데지주",
+"market": "코스피200",
+"entry": 25350,
+"entry_date": "2026-12-08",
+"days": 1,
+"price": 27300,
+"pnl": 7.69,
+"reason": "조건 유지",
+"severity": "정상",
+"grade": "",
+"gsell": 0.0,
+"gbuy": 28.8,
+"gb_slope5": 23.1,
+"t": 22.9,
+"b": 73.9,
+"above_ma30": true,
+"red": true
+}
+],
+"filled": [
+{
+"kind": "매수",
+"code": "004990",
+"name": "롯데지주",
+"price": 25350,
+"pnl": 0.0,
+"days": 0,
+"entry": 25350,
+"entry_date": "2026-12-08",
+"reason": "2026-12-07 신호 2위",
+"severity": "진입",
+"grade": ""
+},
+{
+"kind": "매도",
+"code": "161890",
+"name": "한국콜마",
+"price": 128339,
+"pnl": -7.0,
+"days": 4,
+"entry": 138000,
+"entry_date": "2026-12-02",
+"reason": "장중 손절 (기준 -7.0%) -7.0%",
+"severity": "손절",
+"grade": ""
+},
+{
+"kind": "매도",
+"code": "071050",
+"name": "한국금융지주",
+"price": 149358,
+"pnl": -7.0,
+"days": 2,
+"entry": 160600,
+"entry_date": "2026-12-04",
+"reason": "장중 손절 (기준 -7.0%) -7.0%",
+"severity": "손절",
+"grade": ""
+}
+],
+"order": {
+"buy": [
+"086280"
+],
+"sell": [
+"323410"
+]
+},
+"tb": {
+"buy": [
+{
+"code": "053800",
+"name": "안랩",
+"market": "코스닥150",
+"grade": "홈런",
+"homerun": true,
+"timely": false,
+"score": 80.4,
+"tb_hold": 10,
+"t": 41.5,
+"b": 73.0,
+"u": 53.6,
+"gsell": 0.0,
+"gbuy": 146.0,
+"red": true,
+"ma30": 131993,
+"above_ma30": true,
+"r20": 74.1,
+"close": 199000,
+"chg1": 3.27,
+"chg5": 7.68,
+"chg20": 74.1,
+"amount": 142009783000,
+"vol": 713617,
+"rank": 1
+},
+{
+"code": "009420",
+"name": "한올바이오파마",
+"market": "코스피200",
+"grade": "홈런",
+"homerun": true,
+"timely": false,
+"score": 66.2,
+"tb_hold": 14,
+"t": 45.2,
+"b": 74.2,
+"u": 58.2,
+"gsell": 0.0,
+"gbuy": 78.5,
+"red": true,
+"ma30": 50381,
+"above_ma30": true,
+"r20": 39.0,
+"close": 64700,
+"chg1": 0.15,
+"chg5": 7.12,
+"chg20": 38.99,
+"amount": 18075174300,
+"vol": 279369,
+"rank": 2
+}
+],
+"buy_total": 2,
+"homerun": [
+{
+"code": "053800",
+"name": "안랩",
+"market": "코스닥150",
+"grade": "홈런",
+"homerun": true,
+"timely": false,
+"score": 80.4,
+"tb_hold": 10,
+"t": 41.5,
+"b": 73.0,
+"u": 53.6,
+"gsell": 0.0,
+"gbuy": 146.0,
+"red": true,
+"ma30": 131993,
+"above_ma30": true,
+"r20": 74.1,
+"close": 199000,
+"chg1": 3.27,
+"chg5": 7.68,
+"chg20": 74.1,
+"amount": 142009783000,
+"vol": 713617,
+"rank": 1
+},
+{
+"code": "009420",
+"name": "한올바이오파마",
+"market": "코스피200",
+"grade": "홈런",
+"homerun": true,
+"timely": false,
+"score": 66.2,
+"tb_hold": 14,
+"t": 45.2,
+"b": 74.2,
+"u": 58.2,
+"gsell": 0.0,
+"gbuy": 78.5,
+"red": true,
+"ma30": 50381,
+"above_ma30": true,
+"r20": 39.0,
+"close": 64700,
+"chg1": 0.15,
+"chg5": 7.12,
+"chg20": 38.99,
+"amount": 18075174300,
+"vol": 279369,
+"rank": 2
+}
+],
+"homerun_total": 2,
+"sell": [],
+"hold": [
+{
+"code": "093320",
+"name": "케이아이엔엑스",
+"market": "코스닥150",
+"entry": 175900,
+"entry_date": "2026-11-05",
+"days": 23,
+"price": 174100,
+"pnl": -1.02,
+"reason": "청선 1.3",
+"severity": "주의",
+"grade": "홈런",
+"gsell": 1.3,
+"gbuy": 44.6,
+"gb_slope5": 1.6,
+"t": 27.0,
+"b": 63.7,
+"above_ma30": true,
+"red": true
+},
+{
+"code": "089860",
+"name": "롯데렌탈",
+"market": "코스피200",
+"entry": 58400,
+"entry_date": "2026-11-13",
+"days": 17,
+"price": 58200,
+"pnl": -0.34,
+"reason": "T·B 유지",
+"severity": "정상",
+"grade": "홈런",
+"gsell": 1.0,
+"gbuy": 17.8,
+"gb_slope5": -1.0,
+"t": 36.3,
+"b": 66.1,
+"above_ma30": true,
+"red": true
+},
+{
+"code": "009420",
+"name": "한올바이오파마",
+"market": "코스피200",
+"entry": 54100,
+"entry_date": "2026-11-26",
+"days": 9,
+"price": 64700,
+"pnl": 19.59,
+"reason": "T·B 유지",
+"severity": "정상",
+"grade": "홈런",
+"gsell": 0.0,
+"gbuy": 78.5,
+"gb_slope5": 11.9,
+"t": 45.2,
+"b": 74.2,
+"above_ma30": true,
+"red": true
+},
+{
+"code": "323410",
+"name": "카카오뱅크",
+"market": "코스피200",
+"entry": 23150,
+"entry_date": "2026-12-02",
+"days": 5,
+"price": 22600,
+"pnl": -2.38,
+"reason": "B 61.1 기준선 근접 · 청선 3.1",
+"severity": "주의",
+"grade": "홈런",
+"gsell": 3.1,
+"gbuy": 17.2,
+"gb_slope5": -3.6,
+"t": 30.8,
+"b": 61.1,
+"above_ma30": true,
+"red": true
+},
+{
+"code": "002790",
+"name": "아모레퍼시픽홀딩스",
+"market": "코스피200",
+"entry": 29150,
+"entry_date": "2026-12-03",
+"days": 4,
+"price": 29200,
+"pnl": 0.17,
+"reason": "B 60.7 기준선 근접 · 청선 1.9",
+"severity": "주의",
+"grade": "홈런",
+"gsell": 1.9,
+"gbuy": 24.3,
+"gb_slope5": 1.5,
+"t": 25.8,
+"b": 60.7,
+"above_ma30": true,
+"red": true
+},
+{
+"code": "456160",
+"name": "지투지바이오",
+"market": "코스닥150",
+"entry": 46900,
+"entry_date": "2026-12-08",
+"days": 1,
+"price": 51000,
+"pnl": 8.74,
+"reason": "B 61.8 기준선 근접 · 청선 3.5",
+"severity": "주의",
+"grade": "홈런",
+"gsell": 3.5,
+"gbuy": 67.2,
+"gb_slope5": -2.0,
+"t": 25.0,
+"b": 61.8,
+"above_ma30": true,
+"red": true
+}
+],
+"filled": [
+{
+"kind": "매수",
+"code": "456160",
+"name": "지투지바이오",
+"price": 46900,
+"pnl": 0.0,
+"days": 0,
+"entry": 46900,
+"entry_date": "2026-12-08",
+"reason": "2026-12-07 신호 2위",
+"severity": "홈런",
+"grade": "홈런"
+}
+],
+"order": {
+"buy": [
+"053800"
+],
+"sell": []
+}
+},
+"stats": {
+"buy": 3,
+"sell": 1,
+"hold": 5,
+"filled": 3,
+"open_positions": 6,
+"tb_buy": 2,
+"tb_homerun": 2,
+"tb_sell": 0,
+"tb_filled": 1,
+"tb_positions": 6
+},
+"perf": {
+"trades": 415,
+"homerun": {
+"n": 242,
+"avg": -0.08,
+"win": 26.9,
+"best": 43.6
+},
+"avg": -0.15,
+"winrate": 28.0,
+"best": 43.6,
+"worst": -20.9,
+"cum": -9.72,
+"avg_days": 3.6,
+"by_reason": {
+"손절": {
+"n": 186,
+"avg": -9.55,
+"win": 0.0
+},
+"이탈": {
+"n": 66,
+"avg": -1.58,
+"win": 27.0
+},
+"익절": {
+"n": 61,
+"avg": 30.88,
+"win": 100.0
+},
+"청선": {
+"n": 37,
+"avg": -2.24,
+"win": 32.0
+},
+"장대음봉": {
+"n": 35,
+"avg": 0.36,
+"win": 34.0
+},
+"적선": {
+"n": 28,
+"avg": 0.85,
+"win": 46.0
+},
+"30일선": {
+"n": 2,
+"avg": -8.36,
+"win": 0.0
+}
+},
+"first": "2026-02-23",
+"last": "2026-12-08"
+},
+"perf_by": {
+"legacy": {
+"trades": 173,
+"homerun": null,
+"avg": -0.24,
+"winrate": 29.5,
+"best": 34.2,
+"worst": -11.8,
+"cum": -5.03,
+"avg_days": 2.8,
+"by_reason": {
+"손절": {
+"n": 57,
+"avg": -7.19,
+"win": 0.0
+},
+"청선": {
+"n": 37,
+"avg": -2.24,
+"win": 32.0
+},
+"장대음봉": {
+"n": 35,
+"avg": 0.36,
+"win": 34.0
+},
+"적선": {
+"n": 28,
+"avg": 0.85,
+"win": 46.0
+},
+"익절": {
+"n": 14,
+"avg": 30.81,
+"win": 100.0
+},
+"30일선": {
+"n": 2,
+"avg": -8.36,
+"win": 0.0
+}
+},
+"first": "2026-02-23",
+"last": "2026-12-08"
+},
+"tb": {
+"trades": 242,
+"homerun": {
+"n": 242,
+"avg": -0.08,
+"win": 26.9,
+"best": 43.6
+},
+"avg": -0.08,
+"winrate": 26.9,
+"best": 43.6,
+"worst": -20.9,
+"cum": -4.94,
+"avg_days": 4.1,
+"by_reason": {
+"손절": {
+"n": 129,
+"avg": -10.6,
+"win": 0.0
+},
+"이탈": {
+"n": 66,
+"avg": -1.58,
+"win": 27.0
+},
+"익절": {
+"n": 47,
+"avg": 30.9,
+"win": 100.0
+}
+},
+"first": "2026-02-23",
+"last": "2026-12-07"
+}
+}
 }
 }

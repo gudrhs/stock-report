@@ -5,7 +5,7 @@
 "entry": 52400,
 "entry_date": "2026-11-04",
 "peak": 58700,
-"days": 23,
+"days": 24,
 "score": 66.2,
 "grade": "",
 "signal_date": "2026-11-03"
@@ -16,7 +16,7 @@
 "entry": 21850,
 "entry_date": "2026-11-26",
 "peak": 23200,
-"days": 8,
+"days": 9,
 "score": 70.3,
 "grade": "",
 "signal_date": "2026-11-25"
@@ -26,8 +26,8 @@
 "market": "코스피200",
 "entry": 132300,
 "entry_date": "2026-12-01",
-"peak": 139200,
-"days": 5,
+"peak": 144400,
+"days": 6,
 "score": 71.9,
 "grade": "",
 "signal_date": "2026-11-30"
@@ -37,43 +37,32 @@
 "market": "코스피200",
 "entry": 70700,
 "entry_date": "2026-12-01",
-"peak": 73800,
-"days": 5,
+"peak": 74100,
+"days": 6,
 "score": 61.3,
 "grade": "",
 "signal_date": "2026-11-30"
-},
-"161890": {
-"name": "한국콜마",
-"market": "코스피200",
-"entry": 138000,
-"entry_date": "2026-12-02",
-"peak": 142500,
-"days": 4,
-"score": 77.4,
-"grade": "",
-"signal_date": "2026-12-01"
-},
-"071050": {
-"name": "한국금융지주",
-"market": "코스피200",
-"entry": 160600,
-"entry_date": "2026-12-04",
-"peak": 160600,
-"days": 2,
-"score": 75.8,
-"grade": "",
-"signal_date": "2026-12-03"
 },
 "022100": {
 "name": "포스코DX",
 "market": "코스피200",
 "entry": 24200,
 "entry_date": "2026-12-04",
-"peak": 24400,
-"days": 2,
+"peak": 25900,
+"days": 3,
 "score": 71.3,
 "grade": "",
 "signal_date": "2026-12-03"
+},
+"004990": {
+"name": "롯데지주",
+"market": "코스피200",
+"entry": 25350,
+"entry_date": "2026-12-08",
+"peak": 27300,
+"days": 1,
+"score": 77.9,
+"grade": "",
+"signal_date": "2026-12-07"
 }
 }

@@ -1,14 +1,21 @@
 {
 "buy": [
 {
-"code": "004990",
-"name": "롯데지주",
+"code": "086280",
+"name": "현대글로비스",
 "market": "코스피200",
-"score": 77.9,
-"rank": 2,
+"score": 64.1,
+"rank": 3,
 "grade": "",
-"signal_date": "2026-12-07"
+"signal_date": "2026-12-08"
 }
 ],
-"sell": []
+"sell": [
+{
+"code": "323410",
+"reason": "적선 5일 기울기 -3.6 — 상승탄력 꺾임",
+"severity": "청산",
+"signal_date": "2026-12-08"
+}
+]
 }
