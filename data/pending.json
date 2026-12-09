@@ -1,21 +1,30 @@
 {
 "buy": [
 {
-"code": "086280",
-"name": "현대글로비스",
+"code": "267250",
+"name": "HD현대",
 "market": "코스피200",
-"score": 64.1,
-"rank": 3,
+"score": 85.2,
+"rank": 2,
 "grade": "",
-"signal_date": "2026-12-08"
+"signal_date": "2026-12-09"
+},
+{
+"code": "002380",
+"name": "KCC",
+"market": "코스피200",
+"score": 78.5,
+"rank": 4,
+"grade": "",
+"signal_date": "2026-12-09"
 }
 ],
 "sell": [
 {
-"code": "323410",
-"reason": "적선 5일 기울기 -3.6 — 상승탄력 꺾임",
+"code": "001040",
+"reason": "장대음봉 -4.1%",
 "severity": "청산",
-"signal_date": "2026-12-08"
+"signal_date": "2026-12-09"
 }
 ]
 }
