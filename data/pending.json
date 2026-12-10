@@ -1,30 +1,14 @@
 {
 "buy": [
 {
-"code": "267250",
-"name": "HD현대",
+"code": "018260",
+"name": "삼성에스디에스",
 "market": "코스피200",
-"score": 85.2,
-"rank": 2,
+"score": 88.1,
+"rank": 1,
 "grade": "",
-"signal_date": "2026-12-09"
-},
-{
-"code": "002380",
-"name": "KCC",
-"market": "코스피200",
-"score": 78.5,
-"rank": 4,
-"grade": "",
-"signal_date": "2026-12-09"
+"signal_date": "2026-12-10"
 }
 ],
-"sell": [
-{
-"code": "001040",
-"reason": "장대음봉 -4.1%",
-"severity": "청산",
-"signal_date": "2026-12-09"
-}
-]
+"sell": []
 }

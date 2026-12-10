@@ -1,4 +1,45 @@
 {
-"buy": [],
-"sell": []
+"buy": [
+{
+"code": "263860",
+"name": "지니언스",
+"market": "코스닥150",
+"score": 92.5,
+"rank": 1,
+"grade": "홈런",
+"signal_date": "2026-12-10"
+},
+{
+"code": "090710",
+"name": "휴림로봇",
+"market": "코스닥150",
+"score": 73.1,
+"rank": 3,
+"grade": "홈런",
+"signal_date": "2026-12-10"
+},
+{
+"code": "024850",
+"name": "HLB이노베이션",
+"market": "코스닥150",
+"score": 67.9,
+"rank": 4,
+"grade": "홈런",
+"signal_date": "2026-12-10"
+}
+],
+"sell": [
+{
+"code": "323410",
+"reason": "B 59.7 < 60 이탈",
+"severity": "이탈",
+"signal_date": "2026-12-10"
+},
+{
+"code": "002790",
+"reason": "B 58.2 < 60 이탈",
+"severity": "이탈",
+"signal_date": "2026-12-10"
+}
+]
 }

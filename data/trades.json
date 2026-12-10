@@ -6654,5 +6654,21 @@
 "reason": "적선 5일 기울기 -3.6 — 상승탄력 꺾임",
 "severity": "청산",
 "cum": -4.81
+},
+{
+"strategy": "기존",
+"grade": "",
+"code": "001040",
+"name": "CJ",
+"market": "코스피200",
+"entry_date": "2026-12-01",
+"exit_date": "2026-12-10",
+"entry": 132300,
+"exit": 138200,
+"pnl": 4.46,
+"days": 7,
+"reason": "장대음봉 -4.1%",
+"severity": "청산",
+"cum": -4.39
 }
 ]
