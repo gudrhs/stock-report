@@ -1,14 +1,11 @@
 {
-"buy": [
+"buy": [],
+"sell": [
 {
 "code": "018260",
-"name": "삼성에스디에스",
-"market": "코스피200",
-"score": 88.1,
-"rank": 1,
-"grade": "",
-"signal_date": "2026-12-10"
+"reason": "장대음봉 -5.9%",
+"severity": "청산",
+"signal_date": "2026-12-11"
 }
-],
-"sell": []
+]
 }

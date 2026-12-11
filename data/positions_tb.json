@@ -5,7 +5,7 @@
 "entry": 175900,
 "entry_date": "2026-11-05",
 "peak": 177300,
-"days": 25,
+"days": 26,
 "score": 49.7,
 "grade": "홈런",
 "signal_date": "2026-11-04"
@@ -16,7 +16,7 @@
 "entry": 58400,
 "entry_date": "2026-11-13",
 "peak": 58700,
-"days": 19,
+"days": 20,
 "score": 23.5,
 "grade": "홈런",
 "signal_date": "2026-11-12"
@@ -27,32 +27,10 @@
 "entry": 54100,
 "entry_date": "2026-11-26",
 "peak": 67400,
-"days": 11,
+"days": 12,
 "score": 55.6,
 "grade": "홈런",
 "signal_date": "2026-11-25"
-},
-"323410": {
-"name": "카카오뱅크",
-"market": "코스피200",
-"entry": 23150,
-"entry_date": "2026-12-02",
-"peak": 23150,
-"days": 7,
-"score": 25.3,
-"grade": "홈런",
-"signal_date": "2026-12-01"
-},
-"002790": {
-"name": "아모레퍼시픽홀딩스",
-"market": "코스피200",
-"entry": 29150,
-"entry_date": "2026-12-03",
-"peak": 29500,
-"days": 6,
-"score": 24.5,
-"grade": "홈런",
-"signal_date": "2026-12-02"
 },
 "456160": {
 "name": "지투지바이오",
@@ -60,7 +38,7 @@
 "entry": 46900,
 "entry_date": "2026-12-08",
 "peak": 51300,
-"days": 3,
+"days": 4,
 "score": 74.4,
 "grade": "홈런",
 "signal_date": "2026-12-07"
@@ -70,10 +48,43 @@
 "market": "코스닥150",
 "entry": 201000,
 "entry_date": "2026-12-09",
-"peak": 213500,
-"days": 2,
+"peak": 215000,
+"days": 3,
 "score": 80.4,
 "grade": "홈런",
 "signal_date": "2026-12-08"
+},
+"263860": {
+"name": "지니언스",
+"market": "코스닥150",
+"entry": 67700,
+"entry_date": "2026-12-11",
+"peak": 68100,
+"days": 1,
+"score": 92.5,
+"grade": "홈런",
+"signal_date": "2026-12-10"
+},
+"090710": {
+"name": "휴림로봇",
+"market": "코스닥150",
+"entry": 7480,
+"entry_date": "2026-12-11",
+"peak": 7660,
+"days": 1,
+"score": 73.1,
+"grade": "홈런",
+"signal_date": "2026-12-10"
+},
+"024850": {
+"name": "HLB이노베이션",
+"market": "코스닥150",
+"entry": 20350,
+"entry_date": "2026-12-11",
+"peak": 20350,
+"days": 1,
+"score": 67.9,
+"grade": "홈런",
+"signal_date": "2026-12-10"
 }
 }

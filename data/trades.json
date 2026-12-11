@@ -6670,5 +6670,37 @@
 "reason": "장대음봉 -4.1%",
 "severity": "청산",
 "cum": -4.39
+},
+{
+"strategy": "TB",
+"grade": "홈런",
+"code": "002790",
+"name": "아모레퍼시픽홀딩스",
+"market": "코스피200",
+"entry_date": "2026-12-03",
+"exit_date": "2026-12-11",
+"entry": 29150,
+"exit": 28800,
+"pnl": -1.2,
+"days": 6,
+"reason": "B 58.2 < 60 이탈",
+"severity": "이탈",
+"cum": -5.05
+},
+{
+"strategy": "TB",
+"grade": "홈런",
+"code": "323410",
+"name": "카카오뱅크",
+"market": "코스피200",
+"entry_date": "2026-12-02",
+"exit_date": "2026-12-11",
+"entry": 23150,
+"exit": 22400,
+"pnl": -3.24,
+"days": 7,
+"reason": "B 59.7 < 60 이탈",
+"severity": "이탈",
+"cum": -5.36
 }
 ]
