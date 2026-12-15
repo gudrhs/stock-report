@@ -1,48 +1,23 @@
 {
 "buy": [
 {
-"code": "053800",
-"name": "안랩",
+"code": "052400",
+"name": "코나아이",
 "market": "코스닥150",
-"score": 86.7,
-"rank": 2,
+"score": 80.8,
+"rank": 3,
 "grade": "홈런",
-"signal_date": "2026-12-14"
+"signal_date": "2026-12-15"
 },
 {
-"code": "358570",
-"name": "지아이이노베이션",
+"code": "437730",
+"name": "삼현",
 "market": "코스닥150",
-"score": 69.2,
+"score": 79.2,
 "rank": 4,
 "grade": "홈런",
-"signal_date": "2026-12-14"
-},
-{
-"code": "466100",
-"name": "클로봇",
-"market": "코스닥150",
-"score": 67.8,
-"rank": 5,
-"grade": "홈런",
-"signal_date": "2026-12-14"
-},
-{
-"code": "099320",
-"name": "쎄트렉아이",
-"market": "코스닥150",
-"score": 63.9,
-"rank": 6,
-"grade": "홈런",
-"signal_date": "2026-12-14"
+"signal_date": "2026-12-15"
 }
 ],
-"sell": [
-{
-"code": "090710",
-"reason": "B 59.9 < 60 이탈",
-"severity": "이탈",
-"signal_date": "2026-12-14"
-}
-]
+"sell": []
 }

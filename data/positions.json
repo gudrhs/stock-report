@@ -1,44 +1,11 @@
 {
-"089860": {
-"name": "롯데렌탈",
-"market": "코스피200",
-"entry": 52400,
-"entry_date": "2026-11-04",
-"peak": 58700,
-"days": 28,
-"score": 66.2,
-"grade": "",
-"signal_date": "2026-11-03"
-},
-"000120": {
-"name": "CJ대한통운",
-"market": "코스피200",
-"entry": 70700,
-"entry_date": "2026-12-01",
-"peak": 74200,
-"days": 10,
-"score": 61.3,
-"grade": "",
-"signal_date": "2026-11-30"
-},
-"022100": {
-"name": "포스코DX",
-"market": "코스피200",
-"entry": 24200,
-"entry_date": "2026-12-04",
-"peak": 26350,
-"days": 7,
-"score": 71.3,
-"grade": "",
-"signal_date": "2026-12-03"
-},
 "004990": {
 "name": "롯데지주",
 "market": "코스피200",
 "entry": 25350,
 "entry_date": "2026-12-08",
 "peak": 28500,
-"days": 5,
+"days": 6,
 "score": 77.9,
 "grade": "",
 "signal_date": "2026-12-07"
@@ -49,7 +16,7 @@
 "entry": 213500,
 "entry_date": "2026-12-09",
 "peak": 220500,
-"days": 4,
+"days": 5,
 "score": 64.1,
 "grade": "",
 "signal_date": "2026-12-08"
@@ -60,7 +27,7 @@
 "entry": 160600,
 "entry_date": "2026-12-10",
 "peak": 160600,
-"days": 3,
+"days": 4,
 "score": 85.2,
 "grade": "",
 "signal_date": "2026-12-09"
@@ -71,7 +38,7 @@
 "entry": 460000,
 "entry_date": "2026-12-10",
 "peak": 460000,
-"days": 3,
+"days": 4,
 "score": 78.5,
 "grade": "",
 "signal_date": "2026-12-09"
