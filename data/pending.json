@@ -1,57 +1,30 @@
 {
 "buy": [
 {
-"code": "042000",
-"name": "카페24",
-"market": "코스닥150",
-"score": 86.1,
+"code": "051910",
+"name": "LG화학",
+"market": "코스피200",
+"score": 73.4,
 "rank": 1,
 "grade": "",
-"signal_date": "2026-12-15"
+"signal_date": "2026-12-16"
 },
 {
-"code": "307950",
-"name": "현대오토에버",
+"code": "450080",
+"name": "에코프로머티",
 "market": "코스피200",
-"score": 83.4,
+"score": 67.7,
 "rank": 2,
 "grade": "",
-"signal_date": "2026-12-15"
-},
-{
-"code": "090360",
-"name": "로보스타",
-"market": "코스닥150",
-"score": 71.7,
-"rank": 3,
-"grade": "",
-"signal_date": "2026-12-15"
+"signal_date": "2026-12-16"
 }
 ],
 "sell": [
 {
-"code": "004990",
-"reason": "청선 8.6 — 8.0선 초과 급이탈",
+"code": "307950",
+"reason": "장대음봉 -5.4%",
 "severity": "청산",
-"signal_date": "2026-12-15"
-},
-{
-"code": "086280",
-"reason": "적선 5일 기울기 -7.9 — 상승탄력 꺾임",
-"severity": "청산",
-"signal_date": "2026-12-15"
-},
-{
-"code": "267250",
-"reason": "적선 5일 기울기 -4.2 — 상승탄력 꺾임",
-"severity": "청산",
-"signal_date": "2026-12-15"
-},
-{
-"code": "002380",
-"reason": "적선 5일 기울기 -3.1 — 상승탄력 꺾임",
-"severity": "청산",
-"signal_date": "2026-12-15"
+"signal_date": "2026-12-16"
 }
 ]
 }

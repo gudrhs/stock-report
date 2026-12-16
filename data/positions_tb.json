@@ -5,7 +5,7 @@
 "entry": 175900,
 "entry_date": "2026-11-05",
 "peak": 177300,
-"days": 28,
+"days": 29,
 "score": 49.7,
 "grade": "홈런",
 "signal_date": "2026-11-04"
@@ -16,7 +16,7 @@
 "entry": 58400,
 "entry_date": "2026-11-13",
 "peak": 58700,
-"days": 22,
+"days": 23,
 "score": 23.5,
 "grade": "홈런",
 "signal_date": "2026-11-12"
@@ -38,21 +38,10 @@
 "entry": 181500,
 "entry_date": "2026-12-14",
 "peak": 189600,
-"days": 2,
+"days": 3,
 "score": 73.1,
 "grade": "홈런",
 "signal_date": "2026-12-11"
-},
-"053800": {
-"name": "안랩",
-"market": "코스닥150",
-"entry": 267500,
-"entry_date": "2026-12-15",
-"peak": 275000,
-"days": 1,
-"score": 86.7,
-"grade": "홈런",
-"signal_date": "2026-12-14"
 },
 "358570": {
 "name": "지아이이노베이션",
@@ -60,7 +49,7 @@
 "entry": 10960,
 "entry_date": "2026-12-15",
 "peak": 10960,
-"days": 1,
+"days": 2,
 "score": 69.2,
 "grade": "홈런",
 "signal_date": "2026-12-14"
@@ -71,7 +60,7 @@
 "entry": 26700,
 "entry_date": "2026-12-15",
 "peak": 26850,
-"days": 1,
+"days": 2,
 "score": 67.8,
 "grade": "홈런",
 "signal_date": "2026-12-14"
@@ -82,9 +71,20 @@
 "entry": 94300,
 "entry_date": "2026-12-15",
 "peak": 98300,
-"days": 1,
+"days": 2,
 "score": 63.9,
 "grade": "홈런",
 "signal_date": "2026-12-14"
+},
+"052400": {
+"name": "코나아이",
+"market": "코스닥150",
+"entry": 35100,
+"entry_date": "2026-12-16",
+"peak": 35100,
+"days": 1,
+"score": 80.8,
+"grade": "홈런",
+"signal_date": "2026-12-15"
 }
 }

@@ -1,46 +1,13 @@
 {
-"004990": {
-"name": "롯데지주",
+"307950": {
+"name": "현대오토에버",
 "market": "코스피200",
-"entry": 25350,
-"entry_date": "2026-12-08",
-"peak": 28500,
-"days": 6,
-"score": 77.9,
+"entry": 424500,
+"entry_date": "2026-12-16",
+"peak": 424500,
+"days": 1,
+"score": 83.4,
 "grade": "",
-"signal_date": "2026-12-07"
-},
-"086280": {
-"name": "현대글로비스",
-"market": "코스피200",
-"entry": 213500,
-"entry_date": "2026-12-09",
-"peak": 220500,
-"days": 5,
-"score": 64.1,
-"grade": "",
-"signal_date": "2026-12-08"
-},
-"267250": {
-"name": "HD현대",
-"market": "코스피200",
-"entry": 160600,
-"entry_date": "2026-12-10",
-"peak": 160600,
-"days": 4,
-"score": 85.2,
-"grade": "",
-"signal_date": "2026-12-09"
-},
-"002380": {
-"name": "KCC",
-"market": "코스피200",
-"entry": 460000,
-"entry_date": "2026-12-10",
-"peak": 460000,
-"days": 4,
-"score": 78.5,
-"grade": "",
-"signal_date": "2026-12-09"
+"signal_date": "2026-12-15"
 }
 }
