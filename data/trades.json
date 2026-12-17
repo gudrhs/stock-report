@@ -6958,5 +6958,53 @@
 "reason": "장중 손절 (기준 -10.0%) -10.0%",
 "severity": "손절",
 "cum": -3.96
+},
+{
+"strategy": "TB",
+"grade": "홈런",
+"code": "093320",
+"name": "케이아이엔엑스",
+"market": "코스닥150",
+"entry_date": "2026-11-05",
+"exit_date": "2026-12-17",
+"entry": 175900,
+"exit": 174000,
+"pnl": -1.08,
+"days": 29,
+"reason": "B 59.9 < 60 이탈",
+"severity": "이탈",
+"cum": -4.07
+},
+{
+"strategy": "기존",
+"grade": "",
+"code": "307950",
+"name": "현대오토에버",
+"market": "코스피200",
+"entry_date": "2026-12-16",
+"exit_date": "2026-12-17",
+"entry": 424500,
+"exit": 415000,
+"pnl": -2.24,
+"days": 1,
+"reason": "장대음봉 -5.4%",
+"severity": "청산",
+"cum": -4.63
+},
+{
+"strategy": "TB",
+"grade": "홈런",
+"code": "466100",
+"name": "클로봇",
+"market": "코스닥150",
+"entry_date": "2026-12-15",
+"exit_date": "2026-12-17",
+"entry": 26700,
+"exit": 25000,
+"pnl": -6.37,
+"days": 2,
+"reason": "B 58.6 < 60 이탈",
+"severity": "이탈",
+"cum": -4.68
 }
 ]

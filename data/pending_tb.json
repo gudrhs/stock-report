@@ -1,36 +1,23 @@
 {
 "buy": [
 {
-"code": "160190",
-"name": "하이젠알앤엠",
+"code": "053800",
+"name": "안랩",
 "market": "코스닥150",
-"score": 79.2,
+"score": 89.2,
+"rank": 1,
+"grade": "홈런",
+"signal_date": "2026-12-17"
+},
+{
+"code": "456160",
+"name": "지투지바이오",
+"market": "코스닥150",
+"score": 67.7,
 "rank": 3,
 "grade": "홈런",
-"signal_date": "2026-12-16"
-},
-{
-"code": "448900",
-"name": "한국피아이엠",
-"market": "코스닥150",
-"score": 79.2,
-"rank": 4,
-"grade": "홈런",
-"signal_date": "2026-12-16"
+"signal_date": "2026-12-17"
 }
 ],
-"sell": [
-{
-"code": "093320",
-"reason": "B 59.9 < 60 이탈",
-"severity": "이탈",
-"signal_date": "2026-12-16"
-},
-{
-"code": "466100",
-"reason": "B 58.6 < 60 이탈",
-"severity": "이탈",
-"signal_date": "2026-12-16"
-}
-]
+"sell": []
 }
