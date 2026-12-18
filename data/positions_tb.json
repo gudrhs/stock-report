@@ -5,7 +5,7 @@
 "entry": 58400,
 "entry_date": "2026-11-13",
 "peak": 58700,
-"days": 24,
+"days": 25,
 "score": 23.5,
 "grade": "홈런",
 "signal_date": "2026-11-12"
@@ -26,8 +26,8 @@
 "market": "코스닥150",
 "entry": 181500,
 "entry_date": "2026-12-14",
-"peak": 205000,
-"days": 4,
+"peak": 207500,
+"days": 5,
 "score": 73.1,
 "grade": "홈런",
 "signal_date": "2026-12-11"
@@ -38,7 +38,7 @@
 "entry": 10960,
 "entry_date": "2026-12-15",
 "peak": 10960,
-"days": 3,
+"days": 4,
 "score": 69.2,
 "grade": "홈런",
 "signal_date": "2026-12-14"
@@ -48,8 +48,8 @@
 "market": "코스닥150",
 "entry": 94300,
 "entry_date": "2026-12-15",
-"peak": 98300,
-"days": 3,
+"peak": 98600,
+"days": 4,
 "score": 63.9,
 "grade": "홈런",
 "signal_date": "2026-12-14"
@@ -60,7 +60,7 @@
 "entry": 35100,
 "entry_date": "2026-12-16",
 "peak": 35100,
-"days": 2,
+"days": 3,
 "score": 80.8,
 "grade": "홈런",
 "signal_date": "2026-12-15"
@@ -70,8 +70,8 @@
 "market": "코스닥150",
 "entry": 31300,
 "entry_date": "2026-12-17",
-"peak": 31300,
-"days": 1,
+"peak": 32050,
+"days": 2,
 "score": 79.2,
 "grade": "홈런",
 "signal_date": "2026-12-16"
@@ -86,5 +86,27 @@
 "score": 79.2,
 "grade": "홈런",
 "signal_date": "2026-12-16"
+},
+"053800": {
+"name": "안랩",
+"market": "코스닥150",
+"entry": 306500,
+"entry_date": "2026-12-18",
+"peak": 308000,
+"days": 1,
+"score": 89.2,
+"grade": "홈런",
+"signal_date": "2026-12-17"
+},
+"456160": {
+"name": "지투지바이오",
+"market": "코스닥150",
+"entry": 53200,
+"entry_date": "2026-12-18",
+"peak": 55000,
+"days": 1,
+"score": 67.7,
+"grade": "홈런",
+"signal_date": "2026-12-17"
 }
 }

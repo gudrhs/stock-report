@@ -1,4 +1,59 @@
 {
-"buy": [],
+"buy": [
+{
+"code": "023590",
+"name": "다우기술",
+"market": "코스피200",
+"score": 85.2,
+"rank": 1,
+"grade": "",
+"signal_date": "2026-12-18"
+},
+{
+"code": "032190",
+"name": "다우데이타",
+"market": "코스닥150",
+"score": 84.4,
+"rank": 2,
+"grade": "",
+"signal_date": "2026-12-18"
+},
+{
+"code": "053610",
+"name": "프로텍",
+"market": "코스닥150",
+"score": 75.4,
+"rank": 3,
+"grade": "",
+"signal_date": "2026-12-18"
+},
+{
+"code": "192080",
+"name": "더블유게임즈",
+"market": "코스피200",
+"score": 69.4,
+"rank": 4,
+"grade": "",
+"signal_date": "2026-12-18"
+},
+{
+"code": "018880",
+"name": "한온시스템",
+"market": "코스피200",
+"score": 57.4,
+"rank": 5,
+"grade": "",
+"signal_date": "2026-12-18"
+},
+{
+"code": "042660",
+"name": "한화오션",
+"market": "코스피200",
+"score": 57.1,
+"rank": 6,
+"grade": "",
+"signal_date": "2026-12-18"
+}
+],
 "sell": []
 }
