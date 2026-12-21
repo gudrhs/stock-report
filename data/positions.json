@@ -4,8 +4,8 @@
 "market": "코스피200",
 "entry": 267500,
 "entry_date": "2026-12-17",
-"peak": 268500,
-"days": 2,
+"peak": 270000,
+"days": 3,
 "score": 73.4,
 "grade": "",
 "signal_date": "2026-12-16"
@@ -16,9 +16,75 @@
 "entry": 31800,
 "entry_date": "2026-12-17",
 "peak": 31800,
-"days": 2,
+"days": 3,
 "score": 67.7,
 "grade": "",
 "signal_date": "2026-12-16"
+},
+"023590": {
+"name": "다우기술",
+"market": "코스피200",
+"entry": 38800,
+"entry_date": "2026-12-21",
+"peak": 39300,
+"days": 1,
+"score": 85.2,
+"grade": "",
+"signal_date": "2026-12-18"
+},
+"032190": {
+"name": "다우데이타",
+"market": "코스닥150",
+"entry": 25650,
+"entry_date": "2026-12-21",
+"peak": 26200,
+"days": 1,
+"score": 84.4,
+"grade": "",
+"signal_date": "2026-12-18"
+},
+"053610": {
+"name": "프로텍",
+"market": "코스닥150",
+"entry": 79800,
+"entry_date": "2026-12-21",
+"peak": 79800,
+"days": 1,
+"score": 75.4,
+"grade": "",
+"signal_date": "2026-12-18"
+},
+"192080": {
+"name": "더블유게임즈",
+"market": "코스피200",
+"entry": 63300,
+"entry_date": "2026-12-21",
+"peak": 63300,
+"days": 1,
+"score": 69.4,
+"grade": "",
+"signal_date": "2026-12-18"
+},
+"018880": {
+"name": "한온시스템",
+"market": "코스피200",
+"entry": 3670,
+"entry_date": "2026-12-21",
+"peak": 3755,
+"days": 1,
+"score": 57.4,
+"grade": "",
+"signal_date": "2026-12-18"
+},
+"042660": {
+"name": "한화오션",
+"market": "코스피200",
+"entry": 51600,
+"entry_date": "2026-12-21",
+"peak": 51600,
+"days": 1,
+"score": 57.1,
+"grade": "",
+"signal_date": "2026-12-18"
 }
 }

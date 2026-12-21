@@ -5,7 +5,7 @@
 "entry": 58400,
 "entry_date": "2026-11-13",
 "peak": 58700,
-"days": 25,
+"days": 26,
 "score": 23.5,
 "grade": "홈런",
 "signal_date": "2026-11-12"
@@ -16,7 +16,7 @@
 "entry": 67700,
 "entry_date": "2026-12-11",
 "peak": 74200,
-"days": 3,
+"days": 4,
 "score": 92.5,
 "grade": "홈런",
 "signal_date": "2026-12-10"
@@ -26,8 +26,8 @@
 "market": "코스닥150",
 "entry": 181500,
 "entry_date": "2026-12-14",
-"peak": 207500,
-"days": 5,
+"peak": 217500,
+"days": 6,
 "score": 73.1,
 "grade": "홈런",
 "signal_date": "2026-12-11"
@@ -38,7 +38,7 @@
 "entry": 10960,
 "entry_date": "2026-12-15",
 "peak": 10960,
-"days": 4,
+"days": 5,
 "score": 69.2,
 "grade": "홈런",
 "signal_date": "2026-12-14"
@@ -49,7 +49,7 @@
 "entry": 94300,
 "entry_date": "2026-12-15",
 "peak": 98600,
-"days": 4,
+"days": 5,
 "score": 63.9,
 "grade": "홈런",
 "signal_date": "2026-12-14"
@@ -60,7 +60,7 @@
 "entry": 35100,
 "entry_date": "2026-12-16",
 "peak": 35100,
-"days": 3,
+"days": 4,
 "score": 80.8,
 "grade": "홈런",
 "signal_date": "2026-12-15"
@@ -71,7 +71,7 @@
 "entry": 31300,
 "entry_date": "2026-12-17",
 "peak": 32050,
-"days": 2,
+"days": 3,
 "score": 79.2,
 "grade": "홈런",
 "signal_date": "2026-12-16"
@@ -92,8 +92,8 @@
 "market": "코스닥150",
 "entry": 306500,
 "entry_date": "2026-12-18",
-"peak": 308000,
-"days": 1,
+"peak": 358000,
+"days": 2,
 "score": 89.2,
 "grade": "홈런",
 "signal_date": "2026-12-17"
@@ -103,8 +103,8 @@
 "market": "코스닥150",
 "entry": 53200,
 "entry_date": "2026-12-18",
-"peak": 55000,
-"days": 1,
+"peak": 58800,
+"days": 2,
 "score": 67.7,
 "grade": "홈런",
 "signal_date": "2026-12-17"
