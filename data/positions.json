@@ -5,7 +5,7 @@
 "entry": 267500,
 "entry_date": "2026-12-17",
 "peak": 270000,
-"days": 3,
+"days": 4,
 "score": 73.4,
 "grade": "",
 "signal_date": "2026-12-16"
@@ -16,7 +16,7 @@
 "entry": 31800,
 "entry_date": "2026-12-17",
 "peak": 31800,
-"days": 3,
+"days": 4,
 "score": 67.7,
 "grade": "",
 "signal_date": "2026-12-16"
@@ -26,8 +26,8 @@
 "market": "코스피200",
 "entry": 38800,
 "entry_date": "2026-12-21",
-"peak": 39300,
-"days": 1,
+"peak": 40200,
+"days": 2,
 "score": 85.2,
 "grade": "",
 "signal_date": "2026-12-18"
@@ -38,19 +38,8 @@
 "entry": 25650,
 "entry_date": "2026-12-21",
 "peak": 26200,
-"days": 1,
+"days": 2,
 "score": 84.4,
-"grade": "",
-"signal_date": "2026-12-18"
-},
-"053610": {
-"name": "프로텍",
-"market": "코스닥150",
-"entry": 79800,
-"entry_date": "2026-12-21",
-"peak": 79800,
-"days": 1,
-"score": 75.4,
 "grade": "",
 "signal_date": "2026-12-18"
 },
@@ -60,7 +49,7 @@
 "entry": 63300,
 "entry_date": "2026-12-21",
 "peak": 63300,
-"days": 1,
+"days": 2,
 "score": 69.4,
 "grade": "",
 "signal_date": "2026-12-18"
@@ -71,20 +60,42 @@
 "entry": 3670,
 "entry_date": "2026-12-21",
 "peak": 3755,
-"days": 1,
+"days": 2,
 "score": 57.4,
 "grade": "",
 "signal_date": "2026-12-18"
 },
-"042660": {
-"name": "한화오션",
+"012330": {
+"name": "현대모비스",
 "market": "코스피200",
-"entry": 51600,
-"entry_date": "2026-12-21",
-"peak": 51600,
+"entry": 449000,
+"entry_date": "2026-12-22",
+"peak": 449500,
 "days": 1,
-"score": 57.1,
+"score": 84.5,
 "grade": "",
-"signal_date": "2026-12-18"
+"signal_date": "2026-12-21"
+},
+"294870": {
+"name": "IPARK현대산업개발",
+"market": "코스피200",
+"entry": 26100,
+"entry_date": "2026-12-22",
+"peak": 26450,
+"days": 1,
+"score": 67.5,
+"grade": "",
+"signal_date": "2026-12-21"
+},
+"011210": {
+"name": "현대위아",
+"market": "코스피200",
+"entry": 53700,
+"entry_date": "2026-12-22",
+"peak": 53700,
+"days": 1,
+"score": 67.3,
+"grade": "",
+"signal_date": "2026-12-21"
 }
 }

@@ -1,39 +1,11 @@
 {
-"buy": [
-{
-"code": "012330",
-"name": "현대모비스",
-"market": "코스피200",
-"score": 84.5,
-"rank": 2,
-"grade": "",
-"signal_date": "2026-12-21"
-},
-{
-"code": "294870",
-"name": "IPARK현대산업개발",
-"market": "코스피200",
-"score": 67.5,
-"rank": 3,
-"grade": "",
-"signal_date": "2026-12-21"
-},
-{
-"code": "011210",
-"name": "현대위아",
-"market": "코스피200",
-"score": 67.3,
-"rank": 4,
-"grade": "",
-"signal_date": "2026-12-21"
-}
-],
+"buy": [],
 "sell": [
 {
-"code": "042660",
-"reason": "장대음봉 -5.7%",
+"code": "450080",
+"reason": "적선 5일 기울기 -3.1 — 상승탄력 꺾임",
 "severity": "청산",
-"signal_date": "2026-12-21"
+"signal_date": "2026-12-22"
 }
 ]
 }
