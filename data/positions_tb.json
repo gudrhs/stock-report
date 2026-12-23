@@ -5,7 +5,7 @@
 "entry": 58400,
 "entry_date": "2026-11-13",
 "peak": 58700,
-"days": 27,
+"days": 28,
 "score": 23.5,
 "grade": "홈런",
 "signal_date": "2026-11-12"
@@ -16,21 +16,10 @@
 "entry": 181500,
 "entry_date": "2026-12-14",
 "peak": 221000,
-"days": 7,
+"days": 8,
 "score": 73.1,
 "grade": "홈런",
 "signal_date": "2026-12-11"
-},
-"358570": {
-"name": "지아이이노베이션",
-"market": "코스닥150",
-"entry": 10960,
-"entry_date": "2026-12-15",
-"peak": 10960,
-"days": 6,
-"score": 69.2,
-"grade": "홈런",
-"signal_date": "2026-12-14"
 },
 "099320": {
 "name": "쎄트렉아이",
@@ -38,7 +27,7 @@
 "entry": 94300,
 "entry_date": "2026-12-15",
 "peak": 98600,
-"days": 6,
+"days": 7,
 "score": 63.9,
 "grade": "홈런",
 "signal_date": "2026-12-14"
@@ -60,7 +49,7 @@
 "entry": 306500,
 "entry_date": "2026-12-18",
 "peak": 358000,
-"days": 3,
+"days": 4,
 "score": 89.2,
 "grade": "홈런",
 "signal_date": "2026-12-17"
@@ -71,9 +60,31 @@
 "entry": 53200,
 "entry_date": "2026-12-18",
 "peak": 58800,
-"days": 3,
+"days": 4,
 "score": 67.7,
 "grade": "홈런",
 "signal_date": "2026-12-17"
+},
+"468530": {
+"name": "프로티나",
+"market": "코스닥150",
+"entry": 90700,
+"entry_date": "2026-12-23",
+"peak": 90700,
+"days": 1,
+"score": 70.8,
+"grade": "홈런",
+"signal_date": "2026-12-22"
+},
+"064400": {
+"name": "LG씨엔에스",
+"market": "코스피200",
+"entry": 97200,
+"entry_date": "2026-12-23",
+"peak": 97200,
+"days": 1,
+"score": 67.3,
+"grade": "홈런",
+"signal_date": "2026-12-22"
 }
 }
