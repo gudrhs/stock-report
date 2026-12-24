@@ -1,21 +1,23 @@
 {
 "buy": [
 {
-"code": "002380",
-"name": "KCC",
+"code": "018260",
+"name": "삼성에스디에스",
 "market": "코스피200",
-"score": 46.6,
-"rank": 1,
+"score": 72.2,
+"rank": 2,
 "grade": "홈런",
-"signal_date": "2026-12-23"
+"signal_date": "2026-12-24"
+},
+{
+"code": "218410",
+"name": "RFHIC",
+"market": "코스닥150",
+"score": 63.7,
+"rank": 4,
+"grade": "홈런",
+"signal_date": "2026-12-24"
 }
 ],
-"sell": [
-{
-"code": "456160",
-"reason": "B 59.9 < 60 이탈",
-"severity": "이탈",
-"signal_date": "2026-12-23"
-}
-]
+"sell": []
 }
