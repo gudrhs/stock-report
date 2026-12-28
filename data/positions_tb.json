@@ -5,7 +5,7 @@
 "entry": 58400,
 "entry_date": "2026-11-13",
 "peak": 58700,
-"days": 29,
+"days": 30,
 "score": 23.5,
 "grade": "홈런",
 "signal_date": "2026-11-12"
@@ -16,7 +16,7 @@
 "entry": 181500,
 "entry_date": "2026-12-14",
 "peak": 221000,
-"days": 9,
+"days": 10,
 "score": 73.1,
 "grade": "홈런",
 "signal_date": "2026-12-11"
@@ -26,8 +26,8 @@
 "market": "코스닥150",
 "entry": 94300,
 "entry_date": "2026-12-15",
-"peak": 98600,
-"days": 8,
+"peak": 99700,
+"days": 9,
 "score": 63.9,
 "grade": "홈런",
 "signal_date": "2026-12-14"
@@ -49,7 +49,7 @@
 "entry": 306500,
 "entry_date": "2026-12-18",
 "peak": 367500,
-"days": 5,
+"days": 6,
 "score": 89.2,
 "grade": "홈런",
 "signal_date": "2026-12-17"
@@ -59,8 +59,8 @@
 "market": "코스닥150",
 "entry": 90700,
 "entry_date": "2026-12-23",
-"peak": 95100,
-"days": 2,
+"peak": 104000,
+"days": 3,
 "score": 70.8,
 "grade": "홈런",
 "signal_date": "2026-12-22"
@@ -70,8 +70,8 @@
 "market": "코스피200",
 "entry": 97200,
 "entry_date": "2026-12-23",
-"peak": 99600,
-"days": 2,
+"peak": 108700,
+"days": 3,
 "score": 67.3,
 "grade": "홈런",
 "signal_date": "2026-12-22"
@@ -81,10 +81,32 @@
 "market": "코스피200",
 "entry": 465000,
 "entry_date": "2026-12-24",
-"peak": 465000,
-"days": 1,
+"peak": 465500,
+"days": 2,
 "score": 46.6,
 "grade": "홈런",
 "signal_date": "2026-12-23"
+},
+"018260": {
+"name": "삼성에스디에스",
+"market": "코스피200",
+"entry": 302000,
+"entry_date": "2026-12-28",
+"peak": 310500,
+"days": 1,
+"score": 72.2,
+"grade": "홈런",
+"signal_date": "2026-12-24"
+},
+"218410": {
+"name": "RFHIC",
+"market": "코스닥150",
+"entry": 89100,
+"entry_date": "2026-12-28",
+"peak": 91000,
+"days": 1,
+"score": 63.7,
+"grade": "홈런",
+"signal_date": "2026-12-24"
 }
 }
