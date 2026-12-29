@@ -1,34 +1,12 @@
 {
-"051910": {
-"name": "LG화학",
-"market": "코스피200",
-"entry": 267500,
-"entry_date": "2026-12-17",
-"peak": 270000,
-"days": 7,
-"score": 73.4,
-"grade": "",
-"signal_date": "2026-12-16"
-},
 "023590": {
 "name": "다우기술",
 "market": "코스피200",
 "entry": 38800,
 "entry_date": "2026-12-21",
 "peak": 41350,
-"days": 5,
+"days": 6,
 "score": 85.2,
-"grade": "",
-"signal_date": "2026-12-18"
-},
-"192080": {
-"name": "더블유게임즈",
-"market": "코스피200",
-"entry": 63300,
-"entry_date": "2026-12-21",
-"peak": 63300,
-"days": 5,
-"score": 69.4,
 "grade": "",
 "signal_date": "2026-12-18"
 },
@@ -38,7 +16,7 @@
 "entry": 3670,
 "entry_date": "2026-12-21",
 "peak": 3925,
-"days": 5,
+"days": 6,
 "score": 57.4,
 "grade": "",
 "signal_date": "2026-12-18"
@@ -49,7 +27,7 @@
 "entry": 449000,
 "entry_date": "2026-12-22",
 "peak": 459000,
-"days": 4,
+"days": 5,
 "score": 84.5,
 "grade": "",
 "signal_date": "2026-12-21"
@@ -59,8 +37,8 @@
 "market": "코스피200",
 "entry": 26100,
 "entry_date": "2026-12-22",
-"peak": 27150,
-"days": 4,
+"peak": 27325,
+"days": 5,
 "score": 67.5,
 "grade": "",
 "signal_date": "2026-12-21"
@@ -71,7 +49,7 @@
 "entry": 53700,
 "entry_date": "2026-12-22",
 "peak": 55900,
-"days": 4,
+"days": 5,
 "score": 67.3,
 "grade": "",
 "signal_date": "2026-12-21"
