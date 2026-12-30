@@ -7214,5 +7214,37 @@
 "reason": "장중 익절 (목표 +30%) +30.0%",
 "severity": "익절",
 "cum": -2.49
+},
+{
+"strategy": "TB",
+"grade": "홈런",
+"code": "002380",
+"name": "KCC",
+"market": "코스피200",
+"entry_date": "2026-12-24",
+"exit_date": "2026-12-30",
+"entry": 465000,
+"exit": 444000,
+"pnl": -4.52,
+"days": 3,
+"reason": "B 57.8 < 60 이탈",
+"severity": "이탈",
+"cum": -2.93
+},
+{
+"strategy": "TB",
+"grade": "홈런",
+"code": "310210",
+"name": "보로노이",
+"market": "코스닥150",
+"entry_date": "2026-12-14",
+"exit_date": "2026-12-30",
+"entry": 181500,
+"exit": 235950,
+"pnl": 30.0,
+"days": 11,
+"reason": "장중 익절 (목표 +30%) +30.0%",
+"severity": "익절",
+"cum": -0.02
 }
 ]

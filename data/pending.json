@@ -1,14 +1,21 @@
 {
 "buy": [
 {
-"code": "103140",
-"name": "풍산",
+"code": "005940",
+"name": "NH투자증권",
 "market": "코스피200",
-"score": 63.5,
+"score": 69.7,
 "rank": 1,
 "grade": "",
-"signal_date": "2026-12-29"
+"signal_date": "2026-12-30"
 }
 ],
-"sell": []
+"sell": [
+{
+"code": "103140",
+"reason": "장대음봉 -4.7%",
+"severity": "청산",
+"signal_date": "2026-12-30"
+}
+]
 }

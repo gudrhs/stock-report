@@ -5,29 +5,18 @@
 "entry": 58400,
 "entry_date": "2026-11-13",
 "peak": 58700,
-"days": 31,
+"days": 32,
 "score": 23.5,
 "grade": "홈런",
 "signal_date": "2026-11-12"
-},
-"310210": {
-"name": "보로노이",
-"market": "코스닥150",
-"entry": 181500,
-"entry_date": "2026-12-14",
-"peak": 230500,
-"days": 11,
-"score": 73.1,
-"grade": "홈런",
-"signal_date": "2026-12-11"
 },
 "099320": {
 "name": "쎄트렉아이",
 "market": "코스닥150",
 "entry": 94300,
 "entry_date": "2026-12-15",
-"peak": 105000,
-"days": 10,
+"peak": 106300,
+"days": 11,
 "score": 63.9,
 "grade": "홈런",
 "signal_date": "2026-12-14"
@@ -49,21 +38,10 @@
 "entry": 97200,
 "entry_date": "2026-12-23",
 "peak": 108700,
-"days": 4,
+"days": 5,
 "score": 67.3,
 "grade": "홈런",
 "signal_date": "2026-12-22"
-},
-"002380": {
-"name": "KCC",
-"market": "코스피200",
-"entry": 465000,
-"entry_date": "2026-12-24",
-"peak": 465500,
-"days": 3,
-"score": 46.6,
-"grade": "홈런",
-"signal_date": "2026-12-23"
 },
 "018260": {
 "name": "삼성에스디에스",
@@ -71,7 +49,7 @@
 "entry": 302000,
 "entry_date": "2026-12-28",
 "peak": 310500,
-"days": 2,
+"days": 3,
 "score": 72.2,
 "grade": "홈런",
 "signal_date": "2026-12-24"
@@ -81,10 +59,43 @@
 "market": "코스닥150",
 "entry": 89100,
 "entry_date": "2026-12-28",
-"peak": 92400,
-"days": 2,
+"peak": 93100,
+"days": 3,
 "score": 63.7,
 "grade": "홈런",
 "signal_date": "2026-12-24"
+},
+"027360": {
+"name": "아주IB투자",
+"market": "코스닥150",
+"entry": 5110,
+"entry_date": "2026-12-30",
+"peak": 5230,
+"days": 1,
+"score": 79.5,
+"grade": "홈런",
+"signal_date": "2026-12-29"
+},
+"468530": {
+"name": "프로티나",
+"market": "코스닥150",
+"entry": 108000,
+"entry_date": "2026-12-30",
+"peak": 110800,
+"days": 1,
+"score": 71.8,
+"grade": "홈런",
+"signal_date": "2026-12-29"
+},
+"204270": {
+"name": "제이앤티씨",
+"market": "코스닥150",
+"entry": 24150,
+"entry_date": "2026-12-30",
+"peak": 24150,
+"days": 1,
+"score": 60.5,
+"grade": "홈런",
+"signal_date": "2026-12-29"
 }
 }

@@ -5,7 +5,7 @@
 "entry": 38800,
 "entry_date": "2026-12-21",
 "peak": 41350,
-"days": 6,
+"days": 7,
 "score": 85.2,
 "grade": "",
 "signal_date": "2026-12-18"
@@ -16,7 +16,7 @@
 "entry": 3670,
 "entry_date": "2026-12-21",
 "peak": 3925,
-"days": 6,
+"days": 7,
 "score": 57.4,
 "grade": "",
 "signal_date": "2026-12-18"
@@ -26,8 +26,8 @@
 "market": "코스피200",
 "entry": 449000,
 "entry_date": "2026-12-22",
-"peak": 459000,
-"days": 5,
+"peak": 461500,
+"days": 6,
 "score": 84.5,
 "grade": "",
 "signal_date": "2026-12-21"
@@ -37,8 +37,8 @@
 "market": "코스피200",
 "entry": 26100,
 "entry_date": "2026-12-22",
-"peak": 27325,
-"days": 5,
+"peak": 27600,
+"days": 6,
 "score": 67.5,
 "grade": "",
 "signal_date": "2026-12-21"
@@ -49,9 +49,20 @@
 "entry": 53700,
 "entry_date": "2026-12-22",
 "peak": 55900,
-"days": 5,
+"days": 6,
 "score": 67.3,
 "grade": "",
 "signal_date": "2026-12-21"
+},
+"103140": {
+"name": "풍산",
+"market": "코스피200",
+"entry": 55400,
+"entry_date": "2026-12-30",
+"peak": 55400,
+"days": 1,
+"score": 63.5,
+"grade": "",
+"signal_date": "2026-12-29"
 }
 }
